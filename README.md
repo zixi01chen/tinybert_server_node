@@ -10,16 +10,6 @@ The project shows the usage of quanti tinybert model in http server mode on Sunr
 git clone https://github.com/zixi01chen/tinybert_server_node
 ```
 
-- Download third party
-
-```shell
-cd tinybert_server_node
-
-wget https://raw.githubusercontent.com/yhirose/cpp-httplib/master/httplib.h
-
-wget https://raw.githubusercontent.com/nlohmann/json/develop/single_include/nlohmann/json.hpp
-```
-
 - Build on Sunrise X5 borad.
 
 ```shell
